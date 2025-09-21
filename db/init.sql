@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS refugio_patitas CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE refugio_patitas;
+
+CREATE TABLE IF NOT EXISTS solicitudes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    mascota VARCHAR(100) NOT NULL,
+    correo VARCHAR(100) NOT NULL,
+    fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
